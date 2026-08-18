@@ -27,3 +27,13 @@ output "app_nsg_id" {
   description = "Resource ID of the application Network Security Group"
   value       = module.networking.app_nsg_id
 }
+
+output "managed_identity_id" {
+  description = "Resource ID of the managed identity"
+  value       = module.security.managed_identity_id
+}
+
+output "key_vault_name" {
+  description = "Name of the Azure Key Vault"
+  value       = module.security.key_vault_name
+}
