@@ -51,3 +51,16 @@ module "app" {
 
   tags = local.common_tags
 }
+
+module "monitoring" {
+  source = "../../modules/monitoring"
+
+  resource_group_name = azurerm_resource_group.main.name
+  location            = azurerm_resource_group.main.location
+  project_name        = var.project_name
+  environment         = var.environment
+
+  web_app_id = module.app.web_app_id
+
+  tags = local.common_tags
+}

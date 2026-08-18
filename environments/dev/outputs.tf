@@ -57,3 +57,13 @@ output "web_app_default_hostname" {
   description = "Default hostname of the Linux Web App."
   value       = module.app.web_app_default_hostname
 }
+
+output "log_analytics_workspace_id" {
+  description = "Resource ID of the Log Analytics Workspace."
+  value       = module.monitoring.log_analytics_workspace_id
+}
+
+output "application_insights_id" {
+  description = "Resource ID of Application Insights."
+  value       = module.monitoring.application_insights_id
+}
