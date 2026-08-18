@@ -37,3 +37,23 @@ output "key_vault_name" {
   description = "Name of the Azure Key Vault"
   value       = module.security.key_vault_name
 }
+
+output "app_service_plan_id" {
+  description = "Resource ID of the App Service Plan."
+  value       = module.app.app_service_plan_id
+}
+
+output "web_app_id" {
+  description = "Resource ID of the Linux Web App."
+  value       = module.app.web_app_id
+}
+
+output "web_app_name" {
+  description = "Name of the Linux Web App."
+  value       = module.app.web_app_name
+}
+
+output "web_app_default_hostname" {
+  description = "Default hostname of the Linux Web App."
+  value       = module.app.web_app_default_hostname
+}
