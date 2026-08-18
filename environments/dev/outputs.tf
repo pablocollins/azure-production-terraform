@@ -10,20 +10,20 @@ output "resource_group_location" {
 
 output "virtual_network_name" {
   description = "Name of the Azure Virtual Network"
-  value       = azurerm_virtual_network.main.name
+  value       = module.networking.virtual_network_name
 }
 
 output "app_subnet_id" {
   description = "Resource ID of the application subnet"
-  value       = azurerm_subnet.app.id
+  value       = module.networking.app_subnet_id
 }
 
 output "private_subnet_id" {
   description = "Resource ID of the private subnet"
-  value       = azurerm_subnet.private.id
+  value       = module.networking.private_subnet_id
 }
 
 output "app_nsg_id" {
   description = "Resource ID of the application Network Security Group"
-  value       = azurerm_network_security_group.app.id
+  value       = module.networking.app_nsg_id
 }
