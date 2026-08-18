@@ -1,0 +1,23 @@
+# Terraform local directories
+**/.terraform/*
+
+# Terraform state
+*.tfstate
+*.tfstate.*
+
+# Terraform variables - may contain secrets
+*.tfvars
+*.tfvars.json
+
+# Terraform plan files
+*.tfplan
+
+# Crash logs
+crash.log
+crash.*.log
+
+# IDE
+.vscode/
+
+# Windows
+Thumbs.db
